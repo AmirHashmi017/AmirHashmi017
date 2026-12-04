@@ -56,10 +56,6 @@
     <img src="https://img.icons8.com/color/48/000000/linkedin.png" width="40"/>
 </a>
 
-<a href="https://www.fiverr.com/amir_hashmi017?public_mode=true">
-    <img src="https://img.icons8.com/color/48/fiverr.png" width="40"/>
-</a>
-
 <a href="https://www.youtube.com/@TechVlogs-zb2dq">
     <img src="https://img.icons8.com/color/48/000000/youtube-play.png" width="40"/>
 </a>
